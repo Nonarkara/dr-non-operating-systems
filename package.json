@@ -6,6 +6,8 @@
   "scripts": {
     "smoke": "node scripts/smoke-check.mjs",
     "snapshot": "node scripts/write-dashboard-snapshot.mjs",
-    "start": "node server.js"
+    "start": "node server.js",
+    "check:slop": "node .non-slop/bin/non-slop.mjs scan . --baseline non-slop-baseline.json --fail-on=P1",
+    "check": "npm run check:slop"
   }
 }
